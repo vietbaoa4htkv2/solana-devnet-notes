@@ -11,6 +11,6 @@ Study notes and a small read-only devnet tool, written while I work through Sola
 ```
 python tools/sol_rpc.py slot
 python tools/sol_rpc.py balance <address>
-python -m unittest tools/test_sol_rpc.py
+python -m unittest discover -s tools
 ```
 No signing, no sending.
